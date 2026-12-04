@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-03T11:37:46+00:00",
+"generated": "2026-12-04T18:10:51+00:00",
 "count": 337,
 "venues": [
 {
@@ -25,7 +25,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "asu-stadium",
@@ -49,7 +49,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "at-t-stadium",
@@ -217,7 +217,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "alfond-stadium",
@@ -361,7 +361,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "alumni-stadium-chestnut-hill",
@@ -385,7 +385,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "alumni-stadium-dover",
@@ -457,7 +457,7 @@
 "notes": "retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "amon-g-carter-stadium",
@@ -481,7 +481,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "angel-stadium",
@@ -553,7 +553,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "arrowhead-stadium",
@@ -577,7 +577,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "arthur-j-rooney-athletic-field",
@@ -745,7 +745,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "bank-of-america-stadium",
@@ -937,7 +937,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "bobby-bowden-field-at-doak-s-campbell-stadium",
@@ -1000,16 +1000,16 @@
 "coverage": {
 "outline": false,
 "outline_kind": "",
-"field": false,
+"field": true,
 "modeled_zones": 0,
 "modeled_concourses": 0,
-"buildings": 22,
-"gates": 24,
+"buildings": 24,
+"gates": 26,
 "elevators": 0,
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "bobcat-stadium",
@@ -1057,7 +1057,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "bragg-memorial-stadium",
@@ -1105,7 +1105,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "brigham-field-at-huskie-stadium",
@@ -1129,7 +1129,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "brooks-field-at-wallace-wade-stadium",
@@ -1153,7 +1153,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "brooks-stadium",
@@ -1225,7 +1225,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "buccaneer-field",
@@ -1321,7 +1321,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "cefcu-stadium",
@@ -1513,7 +1513,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "casem-spinks-stadium",
@@ -1561,7 +1561,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "centennial-bank-stadium",
@@ -1585,7 +1585,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "center-parc-stadium",
@@ -1633,7 +1633,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "christy-mathewson-memorial-stadium",
@@ -1681,7 +1681,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "citizens-bank-park",
@@ -1705,7 +1705,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "clarence-t-c-ching-athletics-complex",
@@ -1753,7 +1753,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "comerica-park",
@@ -1777,7 +1777,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "cooper-field",
@@ -1801,7 +1801,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "coors-field",
@@ -1825,7 +1825,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "crown-field-at-andy-kerr-stadium",
@@ -1849,7 +1849,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "datcu-stadium",
@@ -2113,7 +2113,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "dix-stadium",
@@ -2137,7 +2137,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "dodger-stadium",
@@ -2185,7 +2185,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "dowdy-ficklen-stadium",
@@ -2209,7 +2209,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "doyt-l-perry-stadium",
@@ -2329,7 +2329,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "eccles-coliseum",
@@ -2425,7 +2425,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "energizer-park",
@@ -2473,7 +2473,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "ernest-w-spangler-stadium",
@@ -2569,7 +2569,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "fargodome",
@@ -2641,7 +2641,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "fifth-third-stadium",
@@ -2929,7 +2929,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "franklin-field",
@@ -3073,7 +3073,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "gerald-j-ford-stadium",
@@ -3097,7 +3097,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "gibbs-stadium",
@@ -3121,7 +3121,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "gies-memorial-stadium",
@@ -3241,7 +3241,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "great-american-ball-park",
@@ -3625,7 +3625,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "howard-schnellenberger-field-at-flagler-credit-union-stadium",
@@ -3865,7 +3865,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "jack-trice-stadium",
@@ -3913,7 +3913,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "joan-c-edwards-stadium",
@@ -3937,7 +3937,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "joe-aillet-stadium",
@@ -4057,7 +4057,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "johnson-hagood-stadium",
@@ -4129,7 +4129,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "kenan-stadium",
@@ -4177,7 +4177,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "kessler-field",
@@ -4201,7 +4201,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "kidd-brewer-stadium",
@@ -4273,7 +4273,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "kramer-deromedi-field-at-kelly-shorts-stadium",
@@ -4345,7 +4345,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "l-n-federal-credit-union-stadium",
@@ -4369,7 +4369,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "lavell-edwards-stadium",
@@ -4417,7 +4417,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "lane-stadium-worsham-field",
@@ -4465,7 +4465,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "lincoln-financial-field",
@@ -4705,7 +4705,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "martin-stadium",
@@ -4729,7 +4729,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "mccoll-richardson-field-at-jerry-richardson-stadium",
@@ -4777,7 +4777,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "meade-stadium",
@@ -4801,7 +4801,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "memorial-field",
@@ -4849,7 +4849,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "memorial-stadium-stephenville",
@@ -4945,7 +4945,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "merlin-olsen-field-at-maverik-stadium",
@@ -5017,7 +5017,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "mississippi-veterans-memorial-stadium",
@@ -5041,7 +5041,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "mountain-america-stadium",
@@ -5113,7 +5113,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "nationals-park",
@@ -5281,7 +5281,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "notre-dame-stadium",
@@ -5401,7 +5401,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "ohio-stadium",
@@ -5473,7 +5473,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "oriole-park-at-camden-yards",
@@ -5545,7 +5545,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "pnc-park",
@@ -5785,7 +5785,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "powers-field-at-princeton-stadium",
@@ -5881,7 +5881,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "providence-park",
@@ -5929,7 +5929,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "q2-stadium",
@@ -6025,7 +6025,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "reliant-stadium",
@@ -6049,7 +6049,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "reser-stadium",
@@ -6073,7 +6073,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "rhodes-stadium",
@@ -6097,7 +6097,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "rice-eccles-stadium",
@@ -6169,7 +6169,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "robert-k-kraft-field-at-lawrence-a-wien-stadium",
@@ -6193,7 +6193,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "robert-w-plaster-stadium",
@@ -6265,7 +6265,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "rose-bowl-stadium",
@@ -6313,7 +6313,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "roy-kidd-stadium",
@@ -6337,7 +6337,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "roy-stewart-stadium",
@@ -6481,7 +6481,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "saluki-stadium",
@@ -6577,7 +6577,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "schoellkopf-field",
@@ -6625,7 +6625,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "seatgeek-stadium",
@@ -6649,7 +6649,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "shell-energy-stadium",
@@ -6721,7 +6721,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "skelly-field-at-h-a-chapman-stadium",
@@ -7009,7 +7009,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "steve-spurrier-florida-field-at-ben-hill-griffin-stadium",
@@ -7033,7 +7033,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "stewart-stadium",
@@ -7057,7 +7057,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "strawberry-stadium",
@@ -7081,7 +7081,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "subaru-park",
@@ -7105,7 +7105,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "sun-bowl-stadium",
@@ -7249,7 +7249,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "tiger-stadium",
@@ -7297,7 +7297,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "toyota-stadium",
@@ -7441,7 +7441,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "ub-stadium",
@@ -7513,7 +7513,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "university-stadium-albuquerque",
@@ -7657,7 +7657,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "w-b-mason-stadium",
@@ -7705,7 +7705,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-11-27"
+"updated": "2026-12-04"
 },
 {
 "slug": "waldo-stadium",
@@ -7729,7 +7729,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "walkup-skydome",
@@ -7921,7 +7921,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "william-h-greene-stadium",
@@ -7945,7 +7945,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-04"
 },
 {
 "slug": "williams-brice-stadium",
