@@ -20,7 +20,7 @@ america-first-field,America First Field,MLS,True,True,8,8,30,5,0,0,,2026-12-03
 american-family-field,American Family Field,MLB,True,True,8,7,10,39,0,0,retractable roof: modeled plan applies when the roof is open,2026-12-04
 amon-g-carter-stadium,Amon G. Carter Stadium,FBS,True,True,8,8,30,0,0,0,,2026-12-04
 angel-stadium,Angel Stadium,MLB,True,True,0,0,6,0,0,0,field centre outside stadium outline; seating not modeled,2026-12-05
-anthony-field-at-wildcat-stadium,Anthony Field at Wildcat Stadium,FCS,True,True,8,8,19,0,0,0,,2026-11-30
+anthony-field-at-wildcat-stadium,Anthony Field at Wildcat Stadium,FCS,True,True,8,8,19,0,0,0,,2026-12-07
 armstrong-stadium,Armstrong Stadium,FCS,True,True,8,8,30,1,0,0,,2026-12-04
 arrowhead-stadium,Arrowhead Stadium,NFL,True,True,8,8,1,0,0,0,,2026-12-04
 arthur-j-rooney-athletic-field,Arthur J. Rooney Athletic Field,FCS,True,True,4,3,30,0,0,0,,2026-12-06
@@ -35,7 +35,7 @@ barker-lane-stadium,Barker–Lane Stadium,FCS,True,True,8,8,7,0,0,0,,2026-12-05
 beaver-stadium,Beaver Stadium,FBS,True,True,8,8,19,49,0,0,,2026-12-02
 beirne-stadium,Beirne Stadium,FCS,False,True,0,0,5,0,0,0,no stadium outline in OSM; seating not modeled,2026-12-02
 bethpage-federal-credit-union-stadium,Bethpage Federal Credit Union Stadium,FCS,False,True,0,0,3,0,0,0,no stadium outline in OSM; seating not modeled,2026-12-06
-bill-snyder-family-football-stadium,Bill Snyder Family Football Stadium,FBS,True,True,8,8,22,21,3,0,,2026-11-30
+bill-snyder-family-football-stadium,Bill Snyder Family Football Stadium,FBS,True,True,8,8,22,21,3,0,,2026-12-07
 blaik-field-at-michie-stadium,Blaik Field at Michie Stadium,FBS,True,True,8,8,16,0,0,0,,2026-12-03
 bob-ford-field-at-tom-mary-casey-stadium,Bob Ford Field at Tom & Mary Casey Stadium,FCS,True,False,8,8,5,0,0,0,no playing field mapped; field assumed at 45% of outline,2026-12-04
 bobby-bowden-field-at-doak-s-campbell-stadium,Bobby Bowden Field at Doak S. Campbell Stadium,FBS,True,True,8,8,24,0,0,0,,2026-12-05
@@ -65,7 +65,7 @@ carlisle-faulkner-field-at-m-m-roberts-stadium,Carlisle-Faulkner Field at M.M. R
 casem-spinks-stadium,Casem-Spinks Stadium,FCS,False,True,0,0,4,0,0,0,no stadium outline in OSM; seating not modeled,2026-12-03
 casino-del-sol-stadium,Casino Del Sol Stadium,FBS,True,True,8,8,30,5,0,0,,2026-12-04
 centennial-bank-stadium,Centennial Bank Stadium,FBS,True,True,8,8,11,0,0,0,,2026-12-04
-center-parc-stadium,Center Parc Stadium,FBS,True,True,8,8,26,0,0,0,,2026-11-30
+center-parc-stadium,Center Parc Stadium,FBS,True,True,8,8,30,0,0,0,,2026-12-07
 chase-field,Chase Field,MLB,True,False,8,8,30,3,0,0,no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open,2026-12-04
 christy-mathewson-memorial-stadium,Christy Mathewson–Memorial Stadium,FCS,True,True,8,8,17,2,0,0,,2026-12-05
 citi-field,Citi Field,MLB,True,True,8,8,27,0,0,0,,2026-12-04
@@ -106,7 +106,7 @@ ernest-w-spangler-stadium,Ernest W. Spangler Stadium,FCS,True,True,8,8,5,0,0,0,,
 estes-stadium,Estes Stadium,FCS,False,True,0,0,24,83,0,0,no stadium outline in OSM; seating not modeled,2026-12-03
 everbank-stadium,EverBank Stadium,NFL,True,True,8,8,12,0,0,0,,2026-12-03
 falcon-stadium,Falcon Stadium,FBS,True,True,8,8,0,0,0,0,,2026-12-04
-fargodome,Fargodome,FBS,True,False,8,8,29,4,0,0,"no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",2026-11-30
+fargodome,Fargodome,FBS,True,False,8,8,29,4,0,0,"no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",2026-12-07
 faurot-field-at-memorial-stadium,Faurot Field at Memorial Stadium,FBS,True,True,8,8,23,1,0,0,,2026-12-03
 fenway-park,Fenway Park,MLB,True,True,8,8,30,21,4,0,,2026-12-04
 fifth-third-stadium,Fifth Third Stadium,FBS,True,True,8,8,15,0,0,0,,2026-12-05
@@ -117,11 +117,11 @@ fisher-stadium,Fisher Stadium,FCS,True,True,0,0,30,35,0,0,field centre outside s
 fitton-field,Fitton Field,FCS,True,True,7,7,30,0,0,0,,2026-12-05
 five-star-stadium-at-the-moye-complex,Five Star Stadium at the Moye Complex,FCS,False,False,0,0,14,0,0,0,no stadium outline in OSM; seating not modeled,2026-12-05
 folsom-field,Folsom Field,FBS,True,True,0,0,30,22,0,0,field centre outside stadium outline; seating not modeled,2026-12-05
-ford-field,Ford Field,NFL,True,False,8,8,30,2,0,0,"no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",2026-11-30
+ford-field,Ford Field,NFL,True,False,8,8,30,2,0,0,"no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",2026-12-07
 fortera-stadium,Fortera Stadium,FCS,True,True,8,8,26,11,0,0,,2026-12-03
 frank-howard-field-at-clemson-memorial-stadium,Frank Howard Field at Clemson Memorial Stadium,FBS,True,True,8,8,22,0,0,0,,2026-12-03
 frank-solich-field-at-peden-stadium,Frank Solich Field at Peden Stadium,FBS,True,True,8,8,16,3,0,0,,2026-12-04
-franklin-field,Franklin Field,FCS,True,True,8,8,30,14,0,0,,2026-11-28
+franklin-field,Franklin Field,FCS,True,True,8,8,30,14,0,0,,2026-12-07
 fred-c-yager-stadium,Fred C. Yager Stadium,FBS,True,True,8,8,4,6,0,0,,2026-12-05
 galaxy-stadium,Galaxy Stadium,FBS,True,True,8,8,30,0,0,0,,2026-12-03
 gayle-and-tom-benson-stadium,Gayle and Tom Benson Stadium,FCS,True,True,8,8,26,0,0,0,,2026-11-29
@@ -271,7 +271,7 @@ shi-stadium,SHI Stadium,FBS,True,True,8,8,5,0,0,0,,2026-12-03
 saban-field-at-bryant-denny-stadium,Saban Field at Bryant–Denny Stadium,FBS,True,True,8,8,30,0,0,0,,2026-12-04
 saluki-stadium,Saluki Stadium,FCS,True,True,7,7,16,0,0,0,,2026-12-05
 sanford-stadium,Sanford Stadium,FBS,True,True,8,8,30,12,1,0,,2026-12-03
-saxon-stadium,Saxon Stadium,FCS,True,True,5,5,18,0,0,0,,2026-11-30
+saxon-stadium,Saxon Stadium,FCS,True,True,5,5,18,0,0,0,,2026-12-07
 scheumann-stadium,Scheumann Stadium,FBS,True,True,8,8,7,0,0,0,,2026-12-04
 schoellkopf-field,Schoellkopf Field,FCS,True,True,8,8,30,3,0,0,,2026-11-28
 scottsmiracle-gro-field,ScottsMiracle-Gro Field,MLS,True,True,8,8,17,4,0,0,,2026-12-04
@@ -281,7 +281,7 @@ simmons-bank-field,Simmons Bank Field,FCS,True,True,7,7,21,0,0,0,,2026-12-06
 simmons-bank-liberty-stadium,Simmons Bank Liberty Stadium,FBS,True,True,8,8,15,0,0,0,,2026-12-04
 skelly-field-at-h-a-chapman-stadium,Skelly Field at H. A. Chapman Stadium,FBS,True,True,8,8,28,0,0,0,,2026-12-03
 snapdragon-stadium,Snapdragon Stadium,FBS/MLS,True,True,8,8,28,0,0,0,,2026-12-03
-sofi-stadium,SoFi Stadium,NFL,True,False,8,8,5,0,0,0,no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open,2026-11-28
+sofi-stadium,SoFi Stadium,NFL,True,False,8,8,5,0,0,0,no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open,2026-12-07
 soldier-field,Soldier Field,NFL/MLS,True,True,8,8,5,49,0,0,,2026-12-06
 sonny-lubick-field-at-canvas-stadium,Sonny Lubick Field at Canvas Stadium,FBS,True,True,8,8,24,5,0,0,,2026-12-06
 spartan-stadium,Spartan Stadium,FBS,True,True,8,8,19,0,0,0,,2026-12-03
@@ -331,7 +331,7 @@ william-dick-price-stadium,"William ""Dick"" Price Stadium",FCS,False,True,0,0,1
 william-b-greene-jr-stadium,William B. Greene Jr. Stadium,FCS,True,True,8,8,7,0,0,0,,2026-12-04
 william-h-greene-stadium,William H. Greene Stadium,FCS,True,True,8,8,30,0,0,0,,2026-12-04
 williams-brice-stadium,Williams–Brice Stadium,FBS,True,True,8,8,30,0,0,0,,2026-12-05
-wrigley-field,Wrigley Field,MLB,True,True,8,8,30,4,1,0,,2026-11-29
+wrigley-field,Wrigley Field,MLB,True,True,8,8,30,4,1,0,,2026-12-07
 yale-bowl,Yale Bowl,FCS,True,True,8,8,4,0,0,0,,2026-12-02
 yankee-stadium,Yankee Stadium,MLB/MLS,True,True,8,8,30,0,1,0,,2026-12-06
 yulman-stadium,Yulman Stadium,FBS,True,True,0,0,27,0,0,0,field centre outside stadium outline; seating not modeled,2026-12-05

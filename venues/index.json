@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-06T17:15:26+00:00",
+"generated": "2026-12-07T21:09:08+00:00",
 "count": 337,
 "venues": [
 {
@@ -529,7 +529,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "armstrong-stadium",
@@ -889,7 +889,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "blaik-field-at-michie-stadium",
@@ -1603,13 +1603,13 @@
 "field": true,
 "modeled_zones": 8,
 "modeled_concourses": 8,
-"buildings": 26,
+"buildings": 30,
 "gates": 0,
 "elevators": 0,
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "chase-field",
@@ -2593,7 +2593,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "faurot-field-at-memorial-stadium",
@@ -2857,7 +2857,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "fortera-stadium",
@@ -2953,7 +2953,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-07"
 },
 {
 "slug": "fred-c-yager-stadium",
@@ -6553,7 +6553,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-30"
+"updated": "2026-12-07"
 },
 {
 "slug": "scheumann-stadium",
@@ -6793,7 +6793,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-11-28"
+"updated": "2026-12-07"
 },
 {
 "slug": "soldier-field",
@@ -7993,7 +7993,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-11-29"
+"updated": "2026-12-07"
 },
 {
 "slug": "yale-bowl",
