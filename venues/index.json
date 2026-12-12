@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-12T01:14:14+00:00",
+"generated": "2026-12-12T23:11:50+00:00",
 "count": 337,
 "venues": [
 {
@@ -601,7 +601,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-06"
+"updated": "2026-12-12"
 },
 {
 "slug": "arthur-l-williams-stadium",
@@ -1273,7 +1273,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-06"
+"updated": "2026-12-12"
 },
 {
 "slug": "burgess-snow-field-at-amfirst-stadium",
@@ -3481,7 +3481,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-06"
+"updated": "2026-12-12"
 },
 {
 "slug": "highmark-stadium",
@@ -7177,7 +7177,7 @@
 "notes": "retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-06"
+"updated": "2026-12-12"
 },
 {
 "slug": "tql-stadium",
