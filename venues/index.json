@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-12T23:11:50+00:00",
+"generated": "2026-12-13T23:02:38+00:00",
 "count": 337,
 "venues": [
 {
@@ -529,7 +529,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "armstrong-stadium",
@@ -889,7 +889,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "blaik-field-at-michie-stadium",
@@ -1609,7 +1609,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "chase-field",
@@ -2593,7 +2593,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "faurot-field-at-memorial-stadium",
@@ -2953,7 +2953,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "fred-c-yager-stadium",
@@ -6553,7 +6553,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "scheumann-stadium",
@@ -6793,7 +6793,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "soldier-field",
@@ -7993,7 +7993,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-07"
+"updated": "2026-12-13"
 },
 {
 "slug": "yale-bowl",
