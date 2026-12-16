@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-15T05:20:16+00:00",
+"generated": "2026-12-16T03:14:45+00:00",
 "count": 337,
 "venues": [
 {
@@ -145,7 +145,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-08"
+"updated": "2026-12-16"
 },
 {
 "slug": "alamodome",
@@ -289,7 +289,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "allen-e-paulson-stadium",
@@ -1873,7 +1873,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "daikin-park",
@@ -3193,7 +3193,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "globe-life-field",
@@ -3457,7 +3457,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-08"
+"updated": "2026-12-16"
 },
 {
 "slug": "harvard-stadium",
@@ -3697,7 +3697,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "huntington-bank-stadium",
@@ -3745,7 +3745,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "husky-stadium-houston",
@@ -3889,7 +3889,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "jim-wacker-field-at-ufcu-stadium",
@@ -4441,7 +4441,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "levi-s-stadium",
@@ -5569,7 +5569,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "paladin-stadium",
@@ -7753,7 +7753,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-12-08"
+"updated": "2026-12-16"
 },
 {
 "slug": "warren-mcguirk-alumni-stadium",
@@ -7873,7 +7873,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-09"
+"updated": "2026-12-16"
 },
 {
 "slug": "william-dick-price-stadium",
