@@ -310,7 +310,7 @@ truist-stadium,Truist Stadium,FCS,True,True,8,8,30,0,0,0,,2026-12-11
 tucker-stadium,Tucker Stadium,FCS,True,True,8,8,21,4,0,0,,2026-12-15
 u-s-bank-stadium,U.S. Bank Stadium,NFL,True,False,8,8,30,11,0,0,no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open,2026-12-11
 ub-stadium,UB Stadium,FBS,True,True,8,8,7,3,0,0,,2026-12-12
-uc-davis-health-stadium,UC Davis Health Stadium,FCS,True,True,8,8,30,2,0,0,,2026-12-09
+uc-davis-health-stadium,UC Davis Health Stadium,FCS,True,True,8,8,30,2,0,0,,2026-12-16
 uni-dome,UNI-Dome,FCS,True,False,8,8,8,8,0,0,"no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",2026-12-11
 university-stadium-albuquerque,University Stadium,FBS,True,True,8,8,19,1,0,0,,2026-12-11
 university-stadium-carrollton,University Stadium,FCS,False,False,0,0,4,0,0,0,no stadium outline in OSM; seating not modeled,2026-12-15
@@ -325,7 +325,7 @@ walkup-skydome,Walkup Skydome,FCS,True,False,8,8,18,0,0,0,"no playing field mapp
 warren-mcguirk-alumni-stadium,Warren McGuirk Alumni Stadium,FBS,True,True,7,6,4,0,0,0,,2026-12-12
 washington-grizzly-stadium,Washington–Grizzly Stadium,FCS,True,True,8,8,30,0,0,0,,2026-12-11
 wayne-day-family-field-at-carter-finley-stadium,Wayne Day Family Field at Carter–Finley Stadium,FBS,True,True,8,8,17,0,0,0,,2026-12-15
-welcome-stadium,Welcome Stadium,FCS,True,True,8,8,2,0,0,0,,2026-12-08
+welcome-stadium,Welcome Stadium,FCS,True,True,8,8,2,0,0,0,,2026-12-16
 wildcat-stadium,Wildcat Stadium,FCS,True,True,8,8,26,2,0,0,,2026-12-16
 william-dick-price-stadium,"William ""Dick"" Price Stadium",FCS,False,True,0,0,15,2,0,0,no stadium outline in OSM; seating not modeled,2026-12-12
 william-b-greene-jr-stadium,William B. Greene Jr. Stadium,FCS,True,True,8,8,7,0,0,0,,2026-12-12
