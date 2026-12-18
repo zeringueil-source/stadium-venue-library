@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-17T17:11:53+00:00",
+"generated": "2026-12-18T15:44:06+00:00",
 "count": 337,
 "venues": [
 {
@@ -169,7 +169,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "albertsons-stadium",
@@ -385,7 +385,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "alumni-stadium-dover",
@@ -601,7 +601,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "arthur-l-williams-stadium",
@@ -721,7 +721,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "bailey-memorial-stadium",
@@ -937,7 +937,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "bobby-bowden-field-at-doak-s-campbell-stadium",
@@ -1009,7 +1009,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "bobcat-stadium",
@@ -1057,7 +1057,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "bragg-memorial-stadium",
@@ -1105,7 +1105,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "brigham-field-at-huskie-stadium",
@@ -1153,7 +1153,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "brooks-stadium",
@@ -1297,7 +1297,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "busch-stadium",
@@ -1321,7 +1321,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "cefcu-stadium",
@@ -1393,7 +1393,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "california-memorial-stadium",
@@ -1465,7 +1465,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "carl-smith-center-home-of-david-a-harrison-iii-field-at-scott-stadium",
@@ -1489,7 +1489,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "carlisle-faulkner-field-at-m-m-roberts-stadium",
@@ -1633,7 +1633,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "christy-mathewson-memorial-stadium",
@@ -1657,7 +1657,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "citi-field",
@@ -1753,7 +1753,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "comerica-park",
@@ -1825,7 +1825,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "crown-field-at-andy-kerr-stadium",
@@ -1849,7 +1849,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "datcu-stadium",
@@ -1897,7 +1897,7 @@
 "notes": "retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "dakotadome",
@@ -1945,7 +1945,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "darrell-k-royal-texas-memorial-stadium",
@@ -2041,7 +2041,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "delaware-stadium",
@@ -2089,7 +2089,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "dignity-health-sports-park",
@@ -2113,7 +2113,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "dix-stadium",
@@ -2209,7 +2209,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "doyt-l-perry-stadium",
@@ -2233,7 +2233,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "drake-stadium",
@@ -2329,7 +2329,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "eccles-coliseum",
@@ -2377,7 +2377,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "elliott-t-bowers-stadium",
@@ -2425,7 +2425,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "energizer-park",
@@ -2521,7 +2521,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "everbank-stadium",
@@ -2569,7 +2569,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "fargodome",
@@ -2665,7 +2665,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "finley-stadium",
@@ -2809,7 +2809,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "folsom-field",
@@ -2924,12 +2924,12 @@
 "modeled_zones": 8,
 "modeled_concourses": 8,
 "buildings": 16,
-"gates": 3,
+"gates": 2,
 "elevators": 0,
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "franklin-field",
@@ -3097,7 +3097,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "gibbs-stadium",
@@ -3121,7 +3121,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "gies-memorial-stadium",
@@ -3289,7 +3289,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "hancock-stadium",
@@ -3481,7 +3481,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "highmark-stadium",
@@ -3721,7 +3721,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "husky-stadium-seattle",
@@ -3769,7 +3769,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "iccu-dome",
@@ -4129,7 +4129,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "kenan-stadium",
@@ -4177,7 +4177,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "kessler-field",
@@ -4201,7 +4201,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "kidd-brewer-stadium",
@@ -4225,7 +4225,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "kinnick-stadium",
@@ -4249,7 +4249,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "kornblau-field-at-s-b-ballard-stadium",
@@ -4681,7 +4681,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "manning-field-at-john-l-guidry-stadium",
@@ -4705,7 +4705,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "martin-stadium",
@@ -4801,7 +4801,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "memorial-field",
@@ -5065,7 +5065,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "mountaineer-field-at-milan-puskar-stadium",
@@ -5113,7 +5113,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "nationals-park",
@@ -5209,7 +5209,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "nippert-stadium",
@@ -5281,7 +5281,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "notre-dame-stadium",
@@ -5473,7 +5473,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "oriole-park-at-camden-yards",
@@ -5545,7 +5545,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "pnc-park",
@@ -5641,7 +5641,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "paypal-park",
@@ -5833,7 +5833,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "progressive-field",
@@ -5953,7 +5953,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "ralph-f-dellacamera-stadium",
@@ -6073,7 +6073,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "rhodes-stadium",
@@ -6145,7 +6145,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "richardson-stadium",
@@ -6265,7 +6265,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "rose-bowl-stadium",
@@ -6361,7 +6361,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "ryan-field",
@@ -6505,7 +6505,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "sanford-stadium",
@@ -6577,7 +6577,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "schoellkopf-field",
@@ -6625,7 +6625,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "seatgeek-stadium",
@@ -6721,7 +6721,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "skelly-field-at-h-a-chapman-stadium",
@@ -6841,7 +6841,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "spartan-stadium",
@@ -6937,7 +6937,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "stambaugh-stadium",
@@ -6961,7 +6961,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "stanford-stadium",
@@ -6985,7 +6985,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "state-farm-stadium",
@@ -7009,7 +7009,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; retractable roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "steve-spurrier-florida-field-at-ben-hill-griffin-stadium",
@@ -7033,7 +7033,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "stewart-stadium",
@@ -7081,7 +7081,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "subaru-park",
@@ -7105,7 +7105,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "sun-bowl-stadium",
@@ -7201,7 +7201,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "target-field",
@@ -7297,7 +7297,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "toyota-stadium",
@@ -7393,7 +7393,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "tucker-stadium",
@@ -7465,7 +7465,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "uc-davis-health-stadium",
@@ -7537,7 +7537,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "university-stadium-carrollton",
@@ -7585,7 +7585,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "vaught-hemingway-stadium-at-hollingsworth-field",
@@ -7705,7 +7705,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "waldo-stadium",
@@ -7777,7 +7777,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "washington-grizzly-stadium",
@@ -7897,7 +7897,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "william-b-greene-jr-stadium",
@@ -7945,7 +7945,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-18"
 },
 {
 "slug": "williams-brice-stadium",
@@ -8041,7 +8041,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-18"
 },
 {
 "slug": "yulman-stadium",
