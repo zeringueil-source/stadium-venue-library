@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-19T13:54:09+00:00",
+"generated": "2026-12-20T13:30:47+00:00",
 "count": 337,
 "venues": [
 {
@@ -793,7 +793,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-20"
 },
 {
 "slug": "beaver-stadium",
@@ -1609,7 +1609,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-13"
+"updated": "2026-12-20"
 },
 {
 "slug": "chase-field",
@@ -2977,7 +2977,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-20"
 },
 {
 "slug": "galaxy-stadium",
@@ -4561,7 +4561,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-20"
 },
 {
 "slug": "lucas-oil-stadium",
@@ -5137,7 +5137,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-20"
 },
 {
 "slug": "navarre-stadium",
@@ -5497,7 +5497,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-20"
 },
 {
 "slug": "o-brien-field",
@@ -6337,7 +6337,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-12"
+"updated": "2026-12-20"
 },
 {
 "slug": "roy-stewart-stadium",
@@ -6865,7 +6865,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-11"
+"updated": "2026-12-20"
 },
 {
 "slug": "spec-martin-municipal-stadium",
