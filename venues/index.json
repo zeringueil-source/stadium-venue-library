@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-25T15:08:10+00:00",
+"generated": "2026-12-26T14:18:10+00:00",
 "count": 337,
 "venues": [
 {
@@ -793,7 +793,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-20"
+"updated": "2026-12-26"
 },
 {
 "slug": "beaver-stadium",
@@ -1609,7 +1609,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-20"
+"updated": "2026-12-26"
 },
 {
 "slug": "chase-field",
@@ -1801,7 +1801,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "coors-field",
@@ -1921,7 +1921,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; domed venue: the bowl itself is enclosed; lightning shelter is mainly for plazas, lots and tailgates",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "dana-j-dykhouse-stadium",
@@ -2953,7 +2953,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "fred-c-yager-stadium",
@@ -2977,7 +2977,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-20"
+"updated": "2026-12-26"
 },
 {
 "slug": "galaxy-stadium",
@@ -5449,7 +5449,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "oracle-park",
@@ -6817,7 +6817,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "sonny-lubick-field-at-canvas-stadium",
@@ -6865,7 +6865,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-20"
+"updated": "2026-12-26"
 },
 {
 "slug": "spec-martin-municipal-stadium",
@@ -7993,7 +7993,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-19"
+"updated": "2026-12-26"
 },
 {
 "slug": "yale-bowl",
