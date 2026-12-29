@@ -1,6 +1,6 @@
 {
 "schema": "vsp-layout/1",
-"generated": "2026-12-28T17:52:27+00:00",
+"generated": "2026-12-29T16:52:10+00:00",
 "count": 337,
 "venues": [
 {
@@ -25,7 +25,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "asu-stadium",
@@ -289,7 +289,7 @@
 "notes": "no playing field mapped; field assumed at 45% of outline; skylight roof: modeled plan applies when the roof is open",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "allen-e-paulson-stadium",
@@ -313,7 +313,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "allianz-field",
@@ -697,7 +697,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "bmo-stadium",
@@ -913,7 +913,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "bob-ford-field-at-tom-mary-casey-stadium",
@@ -1201,7 +1201,7 @@
 "notes": "no stadium outline in OSM; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "brown-stadium",
@@ -1225,7 +1225,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "buccaneer-field",
@@ -2017,7 +2017,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "daytona-stadium",
@@ -2065,7 +2065,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "dick-s-sporting-goods-park",
@@ -2137,7 +2137,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "dodger-stadium",
@@ -3889,7 +3889,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "jim-wacker-field-at-ufcu-stadium",
@@ -3913,7 +3913,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "joan-c-edwards-stadium",
@@ -4441,7 +4441,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "levi-s-stadium",
@@ -4969,7 +4969,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "metlife-stadium",
@@ -6313,7 +6313,7 @@
 "notes": "",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "roy-kidd-stadium",
@@ -8065,7 +8065,7 @@
 "notes": "field centre outside stadium outline; seating not modeled",
 "traced_features": 0
 },
-"updated": "2026-12-23"
+"updated": "2026-12-29"
 },
 {
 "slug": "zable-stadium",
